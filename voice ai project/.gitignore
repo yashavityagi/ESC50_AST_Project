@@ -1,0 +1,12 @@
+.DS_Store
+.venv/
+tmp/
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Keep the trained lightweight linear-probe checkpoint in GitHub, but do not
+# commit the large ESC-50 dataset archive or extracted audio files.
+ESC-50-master.zip
+ESC-50-master/

@@ -1,0 +1,14 @@
+{
+  "base_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+  "dataset": "ESC-50",
+  "train_folds": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "test_fold": 5,
+  "run_mode": "full",
+  "target_sample_rate": 16000,
+  "final_test_accuracy": 0.9325
+}
